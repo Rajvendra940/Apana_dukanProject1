@@ -27,7 +27,7 @@ public class MyOderController {
 
 		return productService.saveProduct(product);
 	}
-
+// this is get api to feach the all the product
 	@GetMapping("/getAllProduct")
 	public List < Product> getProductOrder( ) {
 
